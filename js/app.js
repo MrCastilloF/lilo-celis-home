@@ -165,11 +165,13 @@
       hogar: "🏠 Hogar",
       cocina: "🍳 Cocina",
       electrodomesticos: "⚡ Electro",
+      tecnologia: "📱 Tecnología",
       belleza: "💅 Belleza",
       deporte: "🏋️ Deporte",
       juguetes: "🧸 Juguetes",
       juegos: "🎱 Juegos",
-      movilidad: "🛴 Movilidad"
+      movilidad: "🛴 Movilidad",
+      oficina: "🖇️ Oficina"
     };
 
     const chips = ["todos", ...categorias].map((cat) => {
